@@ -1,4 +1,10 @@
 ### [Bootstrap 4](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
-### [Animate.css](https://daneden.github.io/animate.css/)
+### [Animate.css](https://daneden.github.io/animate.css/) - CSS library to animate elements
 ### [CSS-Tricks](https://css-tricks.com/)
 ### [W3Schools](https://www.w3schools.com/)
+### Page templates
+* **[Cruip](https://cruip.com/)**
+* [Creative Tim](https://www.creative-tim.com/) 
+* [MDBootstrap](https://mdbootstrap.com/freebies/)
+* [Start Bootstrap](https://startbootstrap.com/themes/)
+* [Mashup](http://www.mashup-template.com/templates.html)
