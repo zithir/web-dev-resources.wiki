@@ -9,3 +9,6 @@
 * [MDBootstrap](https://mdbootstrap.com/freebies/)
 * [Start Bootstrap](https://startbootstrap.com/themes/)
 * [Mashup](http://www.mashup-template.com/templates.html)
+
+### Icon packs
+* [Bytesize icons](https://github.com/danklammer/bytesize-icons)
