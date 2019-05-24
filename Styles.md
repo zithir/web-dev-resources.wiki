@@ -3,6 +3,8 @@
 ### [CSS-Tricks](https://css-tricks.com/)
 ### [W3Schools](https://www.w3schools.com/)
 ### [Grid Cheatsheet](http://grid.malven.co/) - A simple cheatsheet for CSS grid elements
+### [Noshit.xyz](https://interfacer.xyz/) - Large gallery of free styling resources
+
 ### Page templates
 * **[Cruip](https://cruip.com/)**
 * [Creative Tim](https://www.creative-tim.com/) 
