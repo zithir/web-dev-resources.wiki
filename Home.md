@@ -1,9 +1,12 @@
 Welcome to the web-dev-resources wiki!
 
-### General
+## General
 * [CanIUse](https://caniuse.com) - page to check which features of HTML, CSS and Js are supported on which browsers
 
-### Sections
+### [MDN](https://developer.mozilla.org/en-US/)
+* [Events reference](https://developer.mozilla.org/en-US/docs/Web/Events)
+
+## Sections
 * [Styles](https://github.com/zithir/web-dev-resources/wiki/Styles)
 * [React](https://github.com/zithir/web-dev-resources/wiki/React)
 * [Carrer](https://github.com/zithir/web-dev-resources/wiki/Career)
