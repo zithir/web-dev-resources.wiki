@@ -9,6 +9,8 @@ Welcome to the web-dev-resources wiki!
 ### [W3Schools](https://www.w3schools.com/)
 Although W3Schools is said to be a beginner's resources, I prefer it for CSS and HTML
 
+## JavaScript
+
 ## Sections
 * [Styles](https://github.com/zithir/web-dev-resources/wiki/Styles)
 * [React](https://github.com/zithir/web-dev-resources/wiki/React)
