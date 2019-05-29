@@ -1,7 +1,6 @@
 ### [Bootstrap 4](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
 ### [Animate.css](https://daneden.github.io/animate.css/) - CSS library to animate elements
 ### [CSS-Tricks](https://css-tricks.com/)
-### [W3Schools](https://www.w3schools.com/)
 ### [Grid Cheatsheet](http://grid.malven.co/) - A simple cheatsheet for CSS grid elements
 ### [Noshit.xyz](https://interfacer.xyz/) - Large gallery of free styling resources
 ### [CodePen](https://codepen.io) - usefull snippets 
