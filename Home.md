@@ -6,6 +6,9 @@ Welcome to the web-dev-resources wiki!
 ### [MDN](https://developer.mozilla.org/en-US/)
 * [Events reference](https://developer.mozilla.org/en-US/docs/Web/Events)
 
+### [W3Schools](https://www.w3schools.com/)
+Although W3Schools is said to be a beginner's resources, I prefer it for CSS and HTML
+
 ## Sections
 * [Styles](https://github.com/zithir/web-dev-resources/wiki/Styles)
 * [React](https://github.com/zithir/web-dev-resources/wiki/React)
