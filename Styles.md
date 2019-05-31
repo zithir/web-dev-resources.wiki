@@ -18,3 +18,6 @@
 
 ### Tutorials
 * [Grid Garden](http://cssgridgarden.com/) - A funny way to learn CSS grid
+
+### Others
+* [Input Type Color](https://www.w3schools.com/tags/att_input_type_color.asp) Color selector input type
