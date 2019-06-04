@@ -15,6 +15,7 @@ Although W3Schools is said to be a beginner's resources, I prefer it for CSS and
 
 ## APIs
 * [Webhook.site](https://webhook.site/) - A site to test incoming webhooks
+* [Postman](https://www.getpostman.com/) - API development environment
 
 ## Sections
 * [Styles](https://github.com/zithir/web-dev-resources/wiki/Styles)
