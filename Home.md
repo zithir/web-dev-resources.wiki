@@ -13,9 +13,13 @@ Although W3Schools is said to be a beginner's resources, I prefer it for CSS and
 * [Key Codes](https://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)
 * [You Might Not Need Javascript](http://youmightnotneedjquery.com) - jQuery - Vanila JS comparison
 
-## APIs
+## APIs and Webhooks
 * [Webhook.site](https://webhook.site/) - A site to test incoming webhooks
 * [Postman](https://www.getpostman.com/) - API development environment
+* [Dog CEO API](https://github.com/ElliottLandsborough/dog-ceo-api) - for testing API requests
+### Introductions and Tutorials
+* [APIs](https://snipcart.com/blog/apis-integration-usage-benefits)
+* [Webhooks](https://snipcart.com/blog/what-are-webhooks-explained-example)
 
 ## Sections
 * [Styles](https://github.com/zithir/web-dev-resources/wiki/Styles)
