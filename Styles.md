@@ -5,6 +5,8 @@
 ### [Noshit.xyz](https://interfacer.xyz/) - Large gallery of free styling resources
 ### [CodePen](https://codepen.io) - usefull snippets 
 
+### Tools
+* [CSS Diff](https://chrome.google.com/webstore/detail/css-diff/pefnhibkhcfooofgmgoipfpcojnhhljm) - A Chrome extension
 
 ### Page templates
 * **[Cruip](https://cruip.com/)**
