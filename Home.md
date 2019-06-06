@@ -14,10 +14,14 @@ Although W3Schools is said to be a beginner's resources, I prefer it for CSS and
 * [You Might Not Need Javascript](http://youmightnotneedjquery.com) - jQuery - Vanila JS comparison
 
 ## APIs and Webhooks
-* [Webhook.site](https://webhook.site/) - A site to test incoming webhooks
+### Tools and Services
 * [Postman](https://www.getpostman.com/) - API development environment
-* [Dog CEO API](https://github.com/ElliottLandsborough/dog-ceo-api) - for testing API requests
 * [DSYNC](https://www.dsync.com/) - A service that can connect multiple APIs together
+
+### Testing
+* [Webhook.site](https://webhook.site/) - A site to test incoming webhooks
+* [Dog CEO API](https://github.com/ElliottLandsborough/dog-ceo-api) - for testing API requests
+* [Studio Ghibili](https://ghibliapi.herokuapp.com/)
 ### Introductions and Tutorials
 * [APIs](https://snipcart.com/blog/apis-integration-usage-benefits)
 * [Webhooks](https://snipcart.com/blog/what-are-webhooks-explained-example)
