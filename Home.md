@@ -12,6 +12,7 @@ Although W3Schools is said to be a beginner's resources, I prefer it for CSS and
 ## JavaScript
 * [Key Codes](https://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)
 * [You Might Not Need Javascript](http://youmightnotneedjquery.com) - jQuery - Vanila JS comparison
+* [Equality Table](https://dorey.github.io/JavaScript-Equality-Table/)
 
 ## APIs and Webhooks
 ### Tools and Services
