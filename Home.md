@@ -13,7 +13,8 @@ Although W3Schools is said to be a beginner's resources, I prefer it for CSS and
 * [Key Codes](https://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)
 * [You Might Not Need Javascript](http://youmightnotneedjquery.com) - jQuery - Vanila JS comparison
 * [Equality Table](https://dorey.github.io/JavaScript-Equality-Table/)
-* [You Dont Know JS](https://github.com/getify/You-Dont-Know-JS) - This is a series of books diving deep into the core mechanisms of the JavaScript language. 
+* [You Dont Know JS](https://github.com/getify/You-Dont-Know-JS) - This is a series of books diving deep into the core mechanisms of the JavaScript language.
+* [Javascript.ingfo](http://javascript.info) - The modern JavaScript tutorial
 
 ## APIs and Webhooks
 ### Tools and Services
