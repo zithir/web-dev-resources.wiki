@@ -3,10 +3,6 @@ Welcome to the web-dev-resources wiki!
 ## General
 * [CanIUse](https://caniuse.com) - page to check which features of HTML, CSS and Js are supported on which browsers
 
-### [W3Schools](https://www.w3schools.com/)
-Although W3Schools is said to be a beginner's resources, I prefer it for CSS and HTML
-
-
 ## APIs and Webhooks
 ### Tools and Services
 * [Postman](https://www.getpostman.com/) - API development environment
