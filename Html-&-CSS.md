@@ -20,6 +20,7 @@
 * [Input Type Color](https://www.w3schools.com/tags/att_input_type_color.asp) Color selector input type
 
 # Manuals
+* [W3Schools](https://www.w3schools.com/)
 * [CSS-Tricks](https://css-tricks.com/)
 * [Grid Cheatsheet](http://grid.malven.co/) - A simple cheatsheet for CSS grid elements
 ## Tutorials
