@@ -12,7 +12,7 @@
 * [Events reference](https://developer.mozilla.org/en-US/docs/Web/Events)
 
 # React
-##Libraries and Frameworks
+## Libraries and Frameworks
 * [Frontify](https://github.com/frontity/frontity) - a library
 ## Manuals
 ### Tutorials
