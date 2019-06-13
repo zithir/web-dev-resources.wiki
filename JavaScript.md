@@ -1,4 +1,4 @@
-# Libraries
+# Libraries and Framewors
 * [Lodash](https://lodash.com)
 
 # Manuals
@@ -12,7 +12,8 @@
 * [Events reference](https://developer.mozilla.org/en-US/docs/Web/Events)
 
 # React
+##Libraries and Frameworks
+* [Frontify](https://github.com/frontity/frontity) - a library
 ## Manuals
 ### Tutorials
-* [A Complete React Redux Tutorial for Beginners (2019)](https://daveceddia.com/redux-tutorial/) - a comprehensive introduction, but it does not cover everything
 * [React Redux Tutorial for Beginners: The Definitive Guide (2019)](https://www.valentinog.com/blog/redux/) - complex and exhaustive tutorial
