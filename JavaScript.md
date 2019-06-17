@@ -1,5 +1,6 @@
-# Libraries and Framewors
+# Libraries and Frameworks
 * [Lodash](https://lodash.com)
+* [Ramda](https://ramdajs.com/) - functional programming style library
 
 # Manuals
 * [Key Codes](https://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)
@@ -13,7 +14,10 @@
 
 # React
 ## Libraries and Frameworks
-* [Frontify](https://github.com/frontity/frontity) - a library
+* [Frontify](https://github.com/frontity/frontity) - a library for wordpress to use react
+* [Glamorous](https://glamorous.rocks/) - Maintainable CSS with React
+## Tools
+* [React Router](https://reacttraining.com/react-router/)
 ## Manuals
 ### Tutorials
 * [React Redux Tutorial for Beginners: The Definitive Guide (2019)](https://www.valentinog.com/blog/redux/) - complex and exhaustive tutorial
