@@ -1,4 +1,5 @@
 # Libraries and Frameworks
+* [jQuery](https://jquery.com/)
 * [Lodash](https://lodash.com)
 * [Ramda](https://ramdajs.com/) - functional programming style library
 
