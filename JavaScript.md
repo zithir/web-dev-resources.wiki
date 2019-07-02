@@ -11,7 +11,8 @@
 ## Tutorials
 * [Javascript.ingfo](http://javascript.info) - The modern JavaScript tutorial
 ## [MDN](https://developer.mozilla.org/en-US/)
-* [Events reference](https://developer.mozilla.org/en-US/docs/Web/Events)
+* [Events reference](https://
+developer.mozilla.org/en-US/docs/Web/Events)
 
 # React
 ## Libraries and Frameworks
@@ -22,3 +23,4 @@
 ## Manuals
 ### Tutorials
 * [React Redux Tutorial for Beginners: The Definitive Guide (2019)](https://www.valentinog.com/blog/redux/) - complex and exhaustive tutorial
+* [React Loading Screen Tactics: Improving User Experience](https://levelup.gitconnected.com/react-loading-screen-tactics-improving-user-experience-9d115ef92d6b) - a short tutorial on how to add nice loading animations
