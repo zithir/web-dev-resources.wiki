@@ -17,12 +17,16 @@ developer.mozilla.org/en-US/docs/Web/Events)
 # React
 ## Libraries and Frameworks
 * [Frontify](https://github.com/frontity/frontity) - a library for wordpress to use react
+* [Next.js](https://nextjs.org) - A react framework for server-rendered apps
 ### Styling
 * [Glamorous](https://glamorous.rocks/) - Maintainable CSS with React
 * [Styled Components](https://www.styled-components.com)
 * [CSS Modules](https://github.com/css-modules/css-modules)
+* [Material UI](https://material-ui.com) - React components library
+
 ## Tools
 * [React Router](https://reacttraining.com/react-router/)
+* [Gatsby.js](https://www.gatsbyjs.org) - static site generator for React
 ## Manuals
 ### Tutorials
 * [React Redux Tutorial for Beginners: The Definitive Guide (2019)](https://www.valentinog.com/blog/redux/) - complex and exhaustive tutorial
