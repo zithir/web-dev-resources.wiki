@@ -7,6 +7,7 @@
 * [Animate.css](https://daneden.github.io/animate.css/) - CSS library to animate elements
 * [Noshit.xyz](https://interfacer.xyz/) - Large gallery of free styling resources
 * [CodePen](https://codepen.io)
+* [Semantic UI](https://semantic-ui.com/) - component library
 
 ## Page templates
 * **[Cruip](https://cruip.com/)**
