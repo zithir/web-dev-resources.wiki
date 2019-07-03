@@ -17,7 +17,10 @@ developer.mozilla.org/en-US/docs/Web/Events)
 # React
 ## Libraries and Frameworks
 * [Frontify](https://github.com/frontity/frontity) - a library for wordpress to use react
+### Styling
 * [Glamorous](https://glamorous.rocks/) - Maintainable CSS with React
+* [Styled Components](https://www.styled-components.com)
+* [CSS Modules](https://github.com/css-modules/css-modules)
 ## Tools
 * [React Router](https://reacttraining.com/react-router/)
 ## Manuals
