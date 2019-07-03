@@ -23,6 +23,7 @@ developer.mozilla.org/en-US/docs/Web/Events)
 * [Styled Components](https://www.styled-components.com)
 * [CSS Modules](https://github.com/css-modules/css-modules)
 * [Material UI](https://material-ui.com) - React components library
+* [Semantic UI React](https://react.semantic-ui.com) - React components library
 
 ## Tools
 * [React Router](https://reacttraining.com/react-router/)
