@@ -10,5 +10,4 @@
 
 ### Testing
 * [Webhook.site](https://webhook.site/) - A site to test incoming webhooks
-* [Dog CEO API](https://github.com/ElliottLandsborough/dog-ceo-api) - for testing API requests
-* [Studio Ghibili](https://ghibliapi.herokuapp.com/) - for testing API requests
+* [API List](https://apilist.fun) - A public list of free APIs
