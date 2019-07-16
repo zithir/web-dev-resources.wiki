@@ -20,6 +20,7 @@
 * [Icon 8](https://icons8.com/)
 ## Colors
 * [Input Type Color](https://www.w3schools.com/tags/att_input_type_color.asp) Color selector input type
+* [Lea Verou Pattern Galery](https://leaverou.github.io/css3patterns/)
 
 # Manuals
 * [W3Schools](https://www.w3schools.com/)
