@@ -15,8 +15,9 @@
 * [MDBootstrap](https://mdbootstrap.com/freebies/)
 * [Start Bootstrap](https://startbootstrap.com/themes/)
 * [Mashup](http://www.mashup-template.com/templates.html)
-## Icon packs
+## Icons
 * [Bytesize icons](https://github.com/danklammer/bytesize-icons)
+* [Icon 8](https://icons8.com/)
 ## Colors
 * [Input Type Color](https://www.w3schools.com/tags/att_input_type_color.asp) Color selector input type
 
