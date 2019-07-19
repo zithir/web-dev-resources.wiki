@@ -1,3 +1,6 @@
+# General
+* [StateOfJS](https://stateofjs.com)
+
 # Libraries and Frameworks
 * [jQuery](https://jquery.com/)
 * [Lodash](https://lodash.com)
