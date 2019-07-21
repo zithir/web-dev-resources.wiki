@@ -12,7 +12,7 @@
 * [MongoDB](https://www.mongodb.com) - document-based non-relational database
 ## Packages
 * [Knex.js](https://knexjs.org) - SQL query builder, allows connection of server to database
-##Tools
+## Tools
 * [MySQL Workbench](https://www.mysql.com/products/workbench/) - only works for MySQL, bit clumsy but gets the job done; it is able to display syntax errors
 * [DBeaver](https://dbeaver.io) -good looking, nice UI
  
