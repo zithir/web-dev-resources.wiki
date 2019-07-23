@@ -16,6 +16,9 @@
 ## [MDN](https://developer.mozilla.org/en-US/)
 * [Events reference](https://
 developer.mozilla.org/en-US/docs/Web/Events)
+## Coding Style
+* [Highlights from Airbnb style guide](https://medium.com/docon/airbnb-javascript-style-guide-key-takeaways-ffd0370c053)
+* [Full Airbnb style guide](https://github.com/airbnb/javascript}
 
 # React & Redux
 ## Libraries and Frameworks
