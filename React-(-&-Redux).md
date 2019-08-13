@@ -3,6 +3,7 @@
 * [Next.js](https://nextjs.org) - A react framework for server-rendered apps
 * [create-react-app](https://github.com/facebook/create-react-app) - the default react site solution by Facebook
 * [Gatsby](https://www.gatsbyjs.org) - react based site generation, similar to *cra* but with different features (e.g. multiple pages)
+* [React Helmet](https://github.com/nfl/react-helmet) - document head manager
 
 ## Styling
 * [Glamorous](https://glamorous.rocks/) - Maintainable CSS with React
