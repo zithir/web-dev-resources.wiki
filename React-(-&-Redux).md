@@ -23,8 +23,7 @@
 
 # Manuals
 * [How to Use Typescript with React and Redux](https://medium.com/@rossbulat/how-to-use-typescript-with-react-and-redux-a118b1e02b76) - this article contains `tslint.json` configuration suitable for React
+* [Loading component pattern optimisation](https://medium.com/better-programming/implementing-a-loader-react-component-e5535dc66738) - a way to avoid computation of elements that will not be rendered
 ## Tutorials
 * [React Redux Tutorial for Beginners: The Definitive Guide (2019)](https://www.valentinog.com/blog/redux/) - complex and exhaustive tutorial
 * [React Loading Screen Tactics: Improving User Experience](https://levelup.gitconnected.com/react-loading-screen-tactics-improving-user-experience-9d115ef92d6b) - a short tutorial on how to add nice loading animations
-## Articles
-* [Loading component pattern optimisation](https://medium.com/better-programming/implementing-a-loader-react-component-e5535dc66738)
