@@ -1,6 +1,7 @@
 # Freelancing
 Why bother listing it all out. Check out this: https://millo.co/freelance-job-sites
 
+* [Quora: Best sites for developers](https://www.quora.com/Whats-the-best-website-for-finding-freelance-web-developers) - very good answers
 * [UPwork](https://www.upwork.com/) - a freelance site
 * [Fiverr](https://www.fiverr.com/) - a freelance site 
 
