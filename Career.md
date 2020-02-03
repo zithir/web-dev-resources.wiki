@@ -1,4 +1,6 @@
 # Freelancing
+Why bother listing it all out. Check out this: https://millo.co/freelance-job-sites
+
 * [UPwork](https://www.upwork.com/) - a freelance site
 * [Fiverr](https://www.fiverr.com/) - a freelance site 
 
