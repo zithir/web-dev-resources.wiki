@@ -22,6 +22,7 @@
 * [Input Type Color](https://www.w3schools.com/tags/att_input_type_color.asp) Color selector input type
 * [Lea Verou Pattern Galery](https://leaverou.github.io/css3patterns/)
 * [ColorSpace](https://mycolor.space) - a color combiner to select complementary colors
+[Coolors](https://coolors.co/) - generator of random cool-looking color combinations
 
 ## Animations
 * [Particles JS](https://vincentgarreau.com/particles.js/)
