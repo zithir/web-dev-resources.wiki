@@ -27,3 +27,10 @@
 * [React Redux Tutorial for Beginners: The Definitive Guide (2019)](https://www.valentinog.com/blog/redux/) - complex and exhaustive tutorial
 * [React Loading Screen Tactics: Improving User Experience](https://levelup.gitconnected.com/react-loading-screen-tactics-improving-user-experience-9d115ef92d6b) - a short tutorial on how to add nice loading animations
 * [Creating PWA with create-react-app](https://blog.logrocket.com/from-create-react-app-to-pwa/) - tutorial for creating PWA apps that can run offline and on mobile devices
+
+# React Native
+## Tools
+- [Expo](https://expo.io/) - probably the best way to build and deploy RN apps
+
+## Manuals & Tutorials
+- [React Native Code](https://reactnativecode.com/) - advanced concepts and tutorials
