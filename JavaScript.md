@@ -15,7 +15,7 @@
 * [Equality Table](https://dorey.github.io/JavaScript-Equality-Table/)
 * [You Dont Know JS](https://github.com/getify/You-Dont-Know-JS) - This is a series of books diving deep into the core mechanisms of the JavaScript language.
 ## Tutorials
-* [Javascript.ingfo](http://javascript.info) - The modern JavaScript tutorial
+* [Javascript.ingfo](https://javascript.info) - The modern JavaScript tutorial
 ## [MDN](https://developer.mozilla.org/en-US/)
 * [Events reference](https://
 developer.mozilla.org/en-US/docs/Web/Events)
