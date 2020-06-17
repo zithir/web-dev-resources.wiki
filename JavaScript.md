@@ -5,6 +5,9 @@
 * [jQuery](https://jquery.com/)
 * [Lodash](https://lodash.com)
 * [Ramda](https://ramdajs.com/) - functional programming style library
+## Dates
+* [Moment](https://momentjs.com/)
+* [date-fns](https://date-fns.org/) - A more functional approach to handling JS dates
 
 # Manuals
 * [Key Codes](https://www.cambiaresearch.com/articles/15/javascript-char-codes-key-codes)
