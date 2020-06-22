@@ -2,6 +2,7 @@
 ## Tutorials
 * [APIs](https://snipcart.com/blog/apis-integration-usage-benefits)
 * [Webhooks](https://snipcart.com/blog/what-are-webhooks-explained-example)
+* [Websockets](https://blog.logrocket.com/websockets-tutorial-how-to-go-real-time-with-node-and-react-8e4693fbf843/) - In-depth explanation with working example on node server and react client
 
 
 # Tools
