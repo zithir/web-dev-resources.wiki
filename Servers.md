@@ -1,5 +1,10 @@
-# Server 
-* [Express](https://expressjs.com) - most popular server solution
+# Server solutions
+* [Express](https://expressjs.com) - most popular js solution
+
+## Platforms
+Platform as service allows you to use a 3rd party platform and configure it as your server for basic or more complex functinality
+* [Firebase](https://firebase.google.com/) - Modern, and capable, great for real-time applications
+* [Directual](https://www.directual.com/)
 
 # Packages
 * [Nodemon](https://nodemon.io) - watches over changes in scripts and executes them automatically after save
